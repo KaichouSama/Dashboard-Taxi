@@ -1,0 +1,19 @@
+# Abaikan folder dataset mentah CSV berukuran besar
+data_csv/
+*.parquet
+
+# Abaikan file database DuckDB (jika ukurannya besar / dibuat ulang via script)
+# *.duckdb
+# *.duckdb.wal
+
+# Abaikan cache Python & environment virtual
+# __pycache__/
+# *.py[cod]
+# .venv/
+# venv/
+# env/
+
+# Abaikan file konfigurasi sistem & editor
+# .DS_Store
+# Thumbs.db
+# .vscode/
